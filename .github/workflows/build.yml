@@ -128,7 +128,7 @@ jobs:
 
       - name: Generate release body
         env:
-          GH_TOKEN: <redacted>
+          GH_TOKEN: ${{ github.token }}
         run: |
           # Body lists every package in the cumulative release, grouped by
           # architecture with SDK (25.12 apk / 24.10 ipk) as the table column.
